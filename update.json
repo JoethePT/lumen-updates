@@ -1,19 +1,19 @@
 {
-  "published": "2026-11-17T19:40:34.484Z",
+  "published": "2026-12-15T14:45:23.998Z",
   "web": {
-    "version": 6,
-    "zip": "web-6.zip",
-    "sha256": "04ed3cc323a018efe0f4f358ee8b3040c5a777b24ee1130e983f8ebb9198b26e",
-    "size": 355953,
-    "minApp": 24,
-    "notes": "Sync devices."
+    "version": 7,
+    "zip": "web-7.zip",
+    "sha256": "e343c6319171a75f10fc35e3fc8fd3f00f240bc53d389264f5c5dd5f7a2c1951",
+    "size": 362682,
+    "minApp": 25,
+    "notes": "Offline downloads."
   },
   "app": {
-    "versionCode": 24,
-    "versionName": "2.7.0",
-    "apk": "Lumen-2.7.0.apk",
-    "sha256": "5e6b540e56fbfeb1de855045e30c40ff5a18af6fbcec4db3b9ebddb700b28f45",
-    "size": 12772702,
-    "notes": "Sync your phone and TV over home Wi-Fi: Continue watching, favourites, My channels, settings and playlists. Link them in Settings → Sync devices."
+    "versionCode": 25,
+    "versionName": "2.8.0",
+    "apk": "Lumen-2.8.0.apk",
+    "sha256": "c31a47938189048e8c7809459619958ee38c9e180fed889ddf4fceb0d923b2f2",
+    "size": 12779622,
+    "notes": "Offline downloads: save films and episodes to watch with no connection. Download from any film or episode page, or a whole season; find them under Downloads. New signing key: uninstall 2.7.0 and install this version once."
   }
 }
