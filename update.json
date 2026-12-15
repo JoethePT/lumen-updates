@@ -1,19 +1,19 @@
 {
-  "published": "2026-12-15T14:45:23.998Z",
+  "published": "2026-12-15T14:58:58.566Z",
   "web": {
-    "version": 7,
-    "zip": "web-7.zip",
-    "sha256": "e343c6319171a75f10fc35e3fc8fd3f00f240bc53d389264f5c5dd5f7a2c1951",
-    "size": 362682,
-    "minApp": 25,
-    "notes": "Offline downloads."
+    "version": 8,
+    "zip": "web-8.zip",
+    "sha256": "6f0636c22fe8524a9703db648b085522369c5c63e0630ea7065d1ad4f6cfa04b",
+    "size": 363136,
+    "minApp": 26,
+    "notes": "Sync and backup fixes."
   },
   "app": {
-    "versionCode": 25,
-    "versionName": "2.8.0",
-    "apk": "Lumen-2.8.0.apk",
-    "sha256": "c31a47938189048e8c7809459619958ee38c9e180fed889ddf4fceb0d923b2f2",
-    "size": 12779622,
-    "notes": "Offline downloads: save films and episodes to watch with no connection. Download from any film or episode page, or a whole season; find them under Downloads. New signing key: uninstall 2.7.0 and install this version once."
+    "versionCode": 26,
+    "versionName": "2.8.1",
+    "apk": "Lumen-2.8.1.apk",
+    "sha256": "8c335079fb1e8664ad7d05bcbff405ae60cfe77ef7ad5f98ad55dcaed13786c1",
+    "size": 12780078,
+    "notes": "Continue watching now comes across when syncing with another device, and Save a backup file now saves to your Downloads folder."
   }
 }
