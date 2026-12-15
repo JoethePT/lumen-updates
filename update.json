@@ -1,12 +1,12 @@
 {
-  "published": "2026-12-15T14:58:58.566Z",
+  "published": "2026-12-15T15:28:17.783Z",
   "web": {
-    "version": 8,
-    "zip": "web-8.zip",
-    "sha256": "6f0636c22fe8524a9703db648b085522369c5c63e0630ea7065d1ad4f6cfa04b",
-    "size": 363136,
+    "version": 9,
+    "zip": "web-9.zip",
+    "sha256": "a3793d8716423ed9e81e993a68e918d9fbbee92575903ed907391bdfc1757062",
+    "size": 363730,
     "minApp": 26,
-    "notes": "Sync and backup fixes."
+    "notes": "Download speed and time left; every favourite film and series now shows on Home."
   },
   "app": {
     "versionCode": 26,
