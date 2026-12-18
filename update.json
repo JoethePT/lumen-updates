@@ -1,12 +1,12 @@
 {
-  "published": "2026-12-15T15:28:17.783Z",
+  "published": "2026-12-18T18:26:42.821Z",
   "web": {
-    "version": 9,
-    "zip": "web-9.zip",
-    "sha256": "a3793d8716423ed9e81e993a68e918d9fbbee92575903ed907391bdfc1757062",
-    "size": 363730,
+    "version": 10,
+    "zip": "web-10.zip",
+    "sha256": "59e0518c5a40fcd3682c598c348ea705f3c0df0cb6accf8a01aebf980f7d0a49",
+    "size": 364425,
     "minApp": 26,
-    "notes": "Download speed and time left; every favourite film and series now shows on Home."
+    "notes": "Films and episodes retry, then play another copy when one won't load."
   },
   "app": {
     "versionCode": 26,
