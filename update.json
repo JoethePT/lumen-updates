@@ -1,12 +1,12 @@
 {
-  "published": "2026-12-18T18:26:42.821Z",
+  "published": "2026-12-18T18:45:15.657Z",
   "web": {
-    "version": 10,
-    "zip": "web-10.zip",
-    "sha256": "59e0518c5a40fcd3682c598c348ea705f3c0df0cb6accf8a01aebf980f7d0a49",
-    "size": 364425,
+    "version": 11,
+    "zip": "web-11.zip",
+    "sha256": "585ff5cd1552cdd146719527be7c8f06a9ed1935b3a63fb2021c9b8fe67d4c4e",
+    "size": 364758,
     "minApp": 26,
-    "notes": "Films and episodes retry, then play another copy when one won't load."
+    "notes": "Favourites added from Search now show on Home and in Favourites."
   },
   "app": {
     "versionCode": 26,
